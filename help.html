@@ -2,19 +2,33 @@
 <html>
     <head>
         <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Scales website to device resolution.-->
-        <link rel="stylesheet" href="CSS/contact.css"> <!--Imports CSS Style sheet-->
-        <title>Help and FAQ</title> <!--Decides what the tab text says-->
+        <link rel="stylesheet" href="CSS/help.css"> <!--Imports CSS Style sheet-->
+        <title>Help & FAQ</title> <!--Decides what the tab text says-->
         <link rel="shortcut icon" type="image/x-icon" href="Images\favicon.ico">
     </head>
-
     <body>
+        <div id="main">
+            <button class="cartbarbutton" onclick="openNav()"><img src="Images/cart.png"></button>
+            <div class="cartcount" id="cartCount">0</div>
+            <div id="cartbar" class="sidebar">
+                <a href="javascript:void(0)" class="closecart" onclick="closeNav()">&times;</a>
+                <aside== class="cartdisplay">
+                    <h2>Your Cart</h2>
+                    <div class="cartitems">
+                    </div>
+                    <div class="carttotal">
+                        <p><strong>Total: £<span id="total">0.00</span></strong></p>
+                        <p><a href="checkout.html"><strong>Checkout</strong></a></p>
+                    </div>
+                </aside>
+            </div>
         <header>
             <br>
             <h1><a href="index.html"><img src="Images/Logo.png"></a></h1> <!--Links back to home page from the header-->
             <br>
             <div class="dropdowns">
                 <div class="carddropdown">
-                    <button class="tcgbutton" onclick="document.location='cardproducts.html'">Cards &#9660;</button>
+                    <button class="tcgbutton">Cards &#9660;</button>
                         <div class="carddropcont">
                             <a href="pokemon.html">Pokémon</a>
                             <a href="Cyberpunk.html">Cyberpunk TCG</a>
@@ -23,35 +37,97 @@
                         </div>
                 </div>
                 <div class="accdropdown">
-                    <button class="accbutton" onclick="document.location='accessories.html'">Accessories &#9660;</button>
+                    <button class="accbutton">Accessories &#9660;</button>
                         <div class="accdropcont">
                             <a href="playmats.html">Playmats</a>
                             <a href="sleeves.html">Sleeves</a>
                             <a href="deckbox.html">Deck Boxes</a>
                             <a href="dice.html">Dice, Counters, and Coins</a>
-                            <a href="binders.html">Binders</a>
+                            <a href="binders.html">Binders</a>       
                         </div>
                 </div>
                 <div class="helpdropdown">
-                    <button class="helpbutton" onclick="document.location='help.html'">Help &#9660;</button>
+                    <button class="helpbutton">Help &#9660;</button>
                         <div class="helpdropcont">
                             <a href="help.html">Help & FAQ</a>
-                            <a href="contact.html">Contact Us</a>
                             <a href="about.html">About Us</a>
                         </div>
                 </div>
             </div>
         </header>
             <main>
-            </main>
+                <div class="faq">
+                    <h2>FAQ</h2>
+                    <div class="faq1">
+                        <button onclick="faq1()" class="faq1button">How long will my order take to ship? &#9660;</button>
+                        <div id="faqdropdown1" class="faqcont1">
+                           <p>All orders take 2-3 days to ship, although sometimes delays may impact shipping times. If this is the case, you will be alerted at checkout.</p>
+                        </div>
+                    </div>
+                    <div class="faq2">
+                        <button onclick="faq2()" class="faq2button">What countries do you ship to? &#9660;</button>
+                        <div id="faqdropdown2" class="faqcont2">
+                            <p>Currently, we ship to the United Kingdom, United States, Canada, France, and Spain. We are actively working on shipping to more countries, so please check back soon!</p>
+                        </div>
+                    </div>
+                    <div class="faq3">
+                        <button onclick="faq3()" class="faq3button">My order came damaged/missing items! &#9660;</button>
+                        <div id="faqdropdown3" class="faqcont3">
+                            <p>We are so sorry to hear that! Please either shoot us an <a href="mailto:tablefliptcg053@gmail.com">email</a>, or a direct message on any of our social media sites. We will do our best to sort everything out as soon as possible.</p>
+                        </div>
+                    </div>
+                    <div class="faq4">
+                        <button onclick="faq4()" class="faq4button">Are you resellers? &#9660;</button>
+                        <div id="faqdropdown4" class="faqcont4">
+                            <p>Absolutely not! We recieve all of our stock directly from official suppliers, and will never price products at ridiculous amounts above RRP.</p>
+                        </div>
+                    </div>
+                    <div class="faq5">
+                        <button onclick="faq5()" class="faq5button">Where are you based? &#9660;</button>
+                        <div id="faqdropdown5" class="faqcont5">
+                            <p>We are based in the United Kingdom, specifically in London. We don't have our own storefront, though. Any physical storefronts going by the same name, or a similar one, are not affiliated with our company.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact">
+                    <div class="contacttext">
+                    <h2>Contact Us!</h2>
+                    <p>Any additional questions, concerns, or pet photos? <br>
+                    Feel free to use our handy form to send us a message!<br>
+                    If you prefer, you can always send us a DM or an <a href="mailto:tablefliptcg053@gmail.com">email</a> the old fashioned way!</p>
+                    </div>
+                    <form class="contactform">
+                        <input type="text" id="name" name="name" placeholder="Name">
+                        <input type="OrderN" id="OrderN" name="OrderN" placeholder="Order Number (If Applicable)"><br>
+                        <input type="text" id="email" name="email" placeholder="Email Address"><br><br>
+                        <h3 class="contacttext">Please select your issue: </h3>
+                        <input type="radio" id="orderissue" name="reason" value="Issue with Existing Order">
+                        <label for="orderissue">Issue with Existing Order</label>
+                        <input type="radio" id="issueordering" name="reason" value="Issue Placing an Order">
+                        <label for="issueordering">Issue Placing an Order</label>
+                        <input type="radio" id="deliveryorder" name="reason" value="Issue with a Delivered Order">
+                        <label for="deliveryorder">Issue with a Delivered Order</label><br>
+                        <input type="radio" id="other" name="reason" value="Other">
+                        <label for="other">Other: </label><input type="text" id="other" name="reason"><br><br>
+                        <label for="message">What would you like to say?</label><br>
+                        <textarea name="message" id="message" cols="81" rows="10" placeholder="Type message here"></textarea><br>
+                        <input type="submit" value="Send Message">
+                        
 
+                    </form>
+                </div>
+                </main>
+                <script src="Scripts/cart.js"></script>
+                <script src="Scripts/faq.js"></script>
                     <footer>
-                        <br>
-                        <p>Table-Flip TCG</p>
-                        <br>
                         <nav class="bottombar">
-                        <a href="about.html">About us</a>
-                        <a href="contact.html">Contact us</a>
+                            
+                                <div class="contactbottom">
+                                    <p>Contact Us!</p><br>
+                                    <a href="https://x.com/Tablefliptcg"><img class="contactlogos" src="Images/twitter.png">
+                                    <a href="https://www.instagram.com/tablefliptcg053/"><img class="contactlogos" src="Images/instagram.png"></a>
+                                    <a href="https://www.facebook.com/people/Table-Flip-Tcg/pfbid02LDbWRG79u3YiXVNxmSkqevgCNM1kJfWj1UGGd6UfxjF8DurYuqpf8G6vYGr3VFcsl/"><img class="contactlogos" src="Images/facebook.png"></a>   
+                                </div>
                         </nav class="bottombar">
                     </footer>
     </body>
