@@ -53,7 +53,7 @@ main {
   display: none;
 }
 
-/* Next & previous buttons */
+
 .prev, .next {
   cursor: pointer;
   position: absolute;
@@ -459,6 +459,10 @@ footer {
   .slideshow {
     position: relative;
     top: 80px;
+  }
+
+  .prev, .next {
+    font-size: 10px;
   }
 
   .dot{
@@ -868,5 +872,5 @@ footer {
     max-height: unset;
     max-height: 200px;
   }
-  
+
 }
