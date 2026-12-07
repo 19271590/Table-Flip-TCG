@@ -462,7 +462,8 @@ footer {
   }
 
   .prev, .next {
-    font-size: 10px;
+    z-index: 100;
+    font-size: 15px;
   }
 
   .dot{
@@ -585,6 +586,11 @@ footer {
     top: 90px;
   }
 
+  .prev, .next {
+    z-index: 100;
+    font-size: 15px;
+  }
+
   .dot{
     height: 10px;
     width: 10px;
@@ -699,6 +705,11 @@ footer {
   .slideshow {
     position: relative;
     top: 130px;
+  }
+
+  .prev, .next {
+    z-index: 100;
+    font-size: 15px;
   }
 
   .dot{
